@@ -1,0 +1,8 @@
+torch>=2.2
+transformers>=4.40
+evaluate>=0.4
+Pillow>=10.0
+numpy>=1.26
+onnx>=1.16
+onnxruntime>=1.18
+scikit-learn>=1.4
